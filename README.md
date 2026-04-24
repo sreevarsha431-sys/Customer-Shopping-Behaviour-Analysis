@@ -30,3 +30,18 @@ Files
 - Customer Shopping Behaviour Analysis Report.docx - Full project report
 - customer_analysis.pbix - Power BI dashboard file
 - customer_shopping_behavior.csv - Raw dataset
+
+Project Overview
+This project analyzes customer shopping behavior to understand purchasing patterns and improve business decision-making.
+
+---
+
+Key Insights
+- Identified popular product categories  
+- Analyzed customer purchase frequency  
+- Detected spending patterns across different customer segments  
+
+---
+
+Business Impact
+Helps businesses optimize marketing strategies, improve product offerings, and increase customer engagement.
